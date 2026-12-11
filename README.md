@@ -1,16 +1,34 @@
-## Hi there 👋
+# Davidson Nathan
 
-<!--
-**nathansandev/nathansandev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Developer | Systems and Product Engineering**
 
-Here are some ideas to get you started:
+[Portfolio](https://nathansan.dev) · [All repositories](https://github.com/nathansandev?tab=repositories)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Libraries and developer tools
+
+### [CFX](https://github.com/nathansandev/cfx)
+
+A configuration library for C, C++, Go, and Rust. Parse and edit CONF, INI, and CFX files while retaining comments and formatting.
+
+### [termage](https://github.com/nathansandev/termage)
+
+A C library for terminal image rendering. It detects supported graphics protocols and includes C++, Rust, and Go bindings.
+
+## Web application
+
+### [Kadai](https://kadai.dev)
+
+A project planning product that connects boards, checklists, and project docs. [Explore the walkthrough](https://kadai.dev/walkthrough).
+
+## Command-line tool
+
+### [FMPP](https://github.com/nathansandev/fmpp)
+
+A Linux utility that tracks file changes, keeps event history, and compares current contents with trusted SHA-256 hashes.
+
+## Technologies
+
+- **Languages and scripting** · C · C++ · Go · Rust · TypeScript · JavaScript · Python · Bash
+- **Web and application development** · HTML · CSS · Vue · Nuxt · Node.js
+- **Systems and tools** · Unix · Linux · Git · CMake
+- **Data and storage** · SQL · PostgreSQL · SQLite
