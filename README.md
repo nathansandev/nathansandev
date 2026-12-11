@@ -8,7 +8,7 @@
 
 ### [CFX](https://github.com/nathansandev/cfx)
 
-A configuration library for C, C++, Go, and Rust. Parse and edit CONF, INI, and CFX files while retaining comments and formatting.
+Configuration library for C, C++, Go, and Rust. Edit CONF, INI, and CFX files while preserving comments and formatting.
 
 ### [termage](https://github.com/nathansandev/termage)
 
